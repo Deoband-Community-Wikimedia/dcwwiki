@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: 'Deoband Community Wikimedia, MediaWiki instance'
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - name: Deoband Community Wikimedia
+    website: 'https://dcwwiki.org/'
+repository-code: 'https://github.com/Deoband-Community-Wikimedia/dcwwiki'
+url: 'https://dcwwiki.org/'
+abstract: >-
+  The configuration, skins, extensions and customisations of
+  the MediaWiki installation that runs the official website of
+  Deoband Community Wikimedia (DCW). MediaWiki core is not
+  included.
+keywords:
+  - MediaWiki
+  - Wikimedia
+  - Deoband Community Wikimedia
+  - wiki
+  - open source
+  - knowledge
