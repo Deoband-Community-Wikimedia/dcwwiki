@@ -32,7 +32,6 @@ jobs:
             **/cache/**
             **/tests/**
             **/.env
-            **/audit_data.log
             **/extensions/**
             **/languages/**
             **/skins/**
