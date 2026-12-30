@@ -1,0 +1,37 @@
+{
+    "@context": "https://w3id.org/codemeta/3.0",
+    "type": "SoftwareSourceCode",
+    "name": "Deoband Community Wikimedia, MediaWiki instance",
+    "description": "The configuration, skins, extensions and customisations of the MediaWiki installation that runs the official website of Deoband Community Wikimedia (DCW). MediaWiki core is not included.",
+    "author": [
+        {
+            "id": "https://dcwwiki.org/",
+            "type": "Organization",
+            "name": "Deoband Community Wikimedia",
+            "url": "https://dcwwiki.org/"
+        }
+    ],
+    "codeRepository": "https://github.com/Deoband-Community-Wikimedia/dcwwiki",
+    "url": "https://dcwwiki.org/",
+    "issueTracker": "https://github.com/Deoband-Community-Wikimedia/dcwwiki/issues",
+    "readme": "https://github.com/Deoband-Community-Wikimedia/dcwwiki/blob/main/README.md",
+    "developmentStatus": "active",
+    "applicationCategory": "Website",
+    "programmingLanguage": [
+        "PHP",
+        "JavaScript"
+    ],
+    "runtimePlatform": "PHP 8.3 or newer",
+    "softwareRequirements": [
+        "MediaWiki 1.46",
+        "MySQL or MariaDB"
+    ],
+    "keywords": [
+        "MediaWiki",
+        "Wikimedia",
+        "Deoband Community Wikimedia",
+        "wiki",
+        "open source",
+        "knowledge"
+    ]
+}

@@ -8,6 +8,9 @@
 !/reflections5/
 !/LocalSettings.php
 !/README.md
+!/CITATION.cff
+!/CODE_OF_CONDUCT.md
+!/codemeta.json
 !/composer.json
 !/composer.local.json
 !/composer.lock
