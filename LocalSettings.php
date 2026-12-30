@@ -223,7 +223,7 @@ $wgDefaultMobileSkin = "WMAU";
 # The following skins were automatically enabled:
 wfLoadSkin( 'Vector' );
 wfLoadSkin( 'WMAU' );
-
+wfLoadSkin( 'DCW' );
 
 # End of automatically generated settings.
 # Add more configuration options below.
