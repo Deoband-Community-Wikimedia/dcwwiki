@@ -1,0 +1,30 @@
+name: Checks
+
+on:
+  pull_request:
+  workflow_call: # deploy.yml runs these before uploading anything
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+      - run: bash .github/scripts/lint.sh
+
+  smoke:
+    name: Skin smoke test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: intl, mbstring, pdo_sqlite, apcu
+      - run: bash .github/scripts/smoke.sh
