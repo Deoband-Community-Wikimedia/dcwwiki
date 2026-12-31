@@ -7,8 +7,12 @@ on:
   workflow_dispatch: # Allows manual trigger from the GitHub Actions tab
 
 jobs:
+  checks:
+    uses: ./.github/workflows/checks.yml
+
   ftp-deploy:
-    name: 🎉 Deploy to Hostinger FTP
+    name: 🎉 DCW Production
+    needs: checks
     runs-on: ubuntu-latest
     steps:
       - name: 🚚 Get latest code
