@@ -1,0 +1,39 @@
+{
+	"name": "DCW",
+	"version": "1.0.0",
+	"author": [ "Deoband Community Wikimedia", "Based on WMAU by Caddie Brain and Sam Wilson" ],
+	"url": "https://dcwwiki.org",
+	"descriptionmsg": "dcw-desc",
+	"namemsg": "skinname-dcw",
+	"license-name": "GPL-3.0-or-later",
+	"type": "skin",
+	"requires": { "MediaWiki": ">= 1.43.0" },
+	"ValidSkinNames": {
+		"dcw": {
+			"class": "MediaWiki\\Skin\\DCW\\SkinDCW",
+			"args": [ {
+				"name": "dcw",
+				"responsive": true,
+				"menus": [ "associated-pages", "views", "actions", "variants", "user-page", "user-menu", "notifications", "user-interface-preferences" ],
+				"templateDirectory": "templates",
+				"styles": [ "skins.dcw" ],
+				"scripts": [ "skins.dcw.js" ],
+				"messages": [ "dcw-brand", "dcw-page", "dcw-menu", "search" ]
+			} ]
+		}
+	},
+	"AutoloadNamespaces": { "MediaWiki\\Skin\\DCW\\": "includes/" },
+	"MessagesDirs": { "DCW": [ "i18n" ] },
+	"HookHandlers": { "main": { "class": "MediaWiki\\Skin\\DCW\\Hooks" } },
+	"Hooks": { "SkinTemplateNavigation::Universal": "main" },
+	"ResourceModules": {
+		"skins.dcw": {
+			"class": "MediaWiki\\ResourceLoader\\SkinModule",
+			"features": [ "normalize", "elements", "content-media", "content-links", "content-links-external", "content-tables", "interface", "interface-message-box", "i18n-ordered-lists", "i18n-all-lists-margins", "i18n-headings", "toc" ],
+			"styles": [ "resources/style.less" ]
+		},
+		"skins.dcw.js": { "scripts": [ "resources/menus.js" ] }
+	},
+	"ResourceFileModulePaths": { "localBasePath": "", "remoteSkinPath": "DCW" },
+	"manifest_version": 2
+}

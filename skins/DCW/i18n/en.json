@@ -1,0 +1,10 @@
+{
+	"@metadata": { "authors": [ "Deoband Community Wikimedia" ] },
+	"skinname-dcw": "DCW",
+	"dcw-desc": "The DCW Wiki skin, matching DCW Engage.",
+	"dcw-brand": "Deoband Community Wikimedia",
+	"dcw-page": "Page",
+	"dcw-menu": "Menu",
+	"dcw-hero-text": "-",
+	"dcw-licence": "Content is available under $1 unless otherwise noted."
+}
