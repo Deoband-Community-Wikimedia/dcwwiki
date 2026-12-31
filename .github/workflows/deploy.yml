@@ -40,3 +40,13 @@ jobs:
             **/.git*/**
             **/tests/**
             **/node_modules/**
+
+      - name: 🎨 Sync the DCW skin
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          local-dir: ./skins/DCW/
+          server-dir: ./skins/DCW/
+

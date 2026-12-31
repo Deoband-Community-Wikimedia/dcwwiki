@@ -1,0 +1,70 @@
+<header class="dcw-header">
+	<div class="dcw-wrap">
+		<a class="dcw-brand" href="{{url-mainpage}}">{{#url-logo}}<img src="{{.}}" width="44" height="44" alt="">{{/url-logo}}<b>{{msg-dcw-brand}}</b></a>
+		<input type="checkbox" id="dcw-toggle" class="dcw-toggle" aria-label="{{msg-dcw-menu}}">
+		<div class="dcw-drawer">
+		<nav class="dcw-nav" aria-label="Main">{{#array-header-menu}}{{>menuitem}}{{/array-header-menu}}</nav>
+		{{#data-search-box}}
+		<form action="{{form-action}}" id="searchform" class="dcw-search" role="search">
+			<input type="hidden" name="title" value="{{page-title}}">
+			{{{html-input}}}
+			<button type="submit">{{msg-search}}</button>
+		</form>
+		{{/data-search-box}}
+		</div>
+		{{#is-registered}}
+		<div class="dcw-user">
+			{{#can-edit}}
+			<details class="dcw-menu dcw-pagemenu"><summary>{{msg-dcw-page}}</summary><div>
+				{{#data-portlets.data-views}}<ul>{{{html-items}}}</ul>{{/data-portlets.data-views}}
+				{{#data-portlets.data-actions}}<ul>{{{html-items}}}</ul>{{/data-portlets.data-actions}}
+				{{#data-portlets.data-variants}}<ul>{{{html-items}}}</ul>{{/data-portlets.data-variants}}
+				{{#data-portlets-sidebar.array-portlets-rest}}<ul>{{{html-items}}}</ul>{{/data-portlets-sidebar.array-portlets-rest}}
+				<ul><li><a href="{{url-recentchanges}}">{{text-recentchanges}}</a></li></ul>
+			</div></details>
+			{{/can-edit}}
+			{{#is-registered}}
+				{{#data-portlets.data-notifications}}<ul class="dcw-notifications">{{{html-items}}}</ul>{{/data-portlets.data-notifications}}
+				<details class="dcw-menu"><summary>{{text-username}}</summary><div>{{#data-portlets.data-user-interface-preferences}}<ul>{{{html-items}}}</ul>{{/data-portlets.data-user-interface-preferences}}{{#data-portlets.data-user-page}}<ul>{{{html-items}}}</ul>{{/data-portlets.data-user-page}}{{#data-portlets.data-user-menu}}<ul>{{{html-items}}}</ul>{{/data-portlets.data-user-menu}}</div></details>
+			{{/is-registered}}
+		</div>
+		{{/is-registered}}
+		<label for="dcw-toggle" class="dcw-burger" title="{{msg-dcw-menu}}">&#9776;</label>
+	</div>
+</header>
+<div class="dcw-wrap dcw-page{{^can-edit}} dcw-reader{{/can-edit}}">
+	{{#html-site-notice}}<div class="dcw-notice">{{{.}}}</div>{{/html-site-notice}}
+	{{{html-user-message}}}
+	{{#data-hero}}
+	<section class="dcw-hero">
+		<div><h1>{{text-title}}</h1>{{{html-text}}}</div>
+		<p>{{#array-buttons}}{{>menuitem}}{{/array-buttons}}</p>
+	</section>
+	{{/data-hero}}
+	<main id="content" class="mw-body">
+		<div class="dcw-titlebar{{#data-hero}} dcw-hidden{{/data-hero}}">
+			{{{html-title-heading}}}
+			{{#array-indicators}}<div class="mw-indicator" id="{{id}}">{{{html}}}</div>{{/array-indicators}}
+		</div>
+		<div class="dcw-content{{#is-home}} dcw-home{{/is-home}}">
+			{{{html-subtitle}}}
+			{{{html-body-content}}}
+			{{{html-after-content}}}
+		</div>
+	</main>
+</div>
+<footer class="dcw-footer">
+	<div class="dcw-wrap">
+		<div class="dcw-footer-top">
+			<div class="dcw-blurb">{{{html-footer-blurb}}}</div>
+			<ul class="dcw-social">
+				{{#array-social}}<li><a href="{{url}}" title="{{name}}" aria-label="{{name}}" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">{{{svg}}}</svg></a></li>{{/array-social}}
+				{{#array-footer-icons}}<li><a href="{{url}}" title="{{title}}" aria-label="{{title}}" rel="me noopener"><img src="{{icon}}" alt=""></a></li>{{/array-footer-icons}}
+			</ul>
+		</div>
+		<nav aria-label="Footer">
+			{{#array-footer-menu}}{{>menuitem}}{{/array-footer-menu}}
+			{{^is-registered}}<a class="dcw-login" href="{{url-login}}">{{text-login}}</a>{{/is-registered}}
+		</nav>
+	</div>
+</footer>

@@ -1,0 +1,16 @@
+__NOEDITSECTION__
+<div class="dcw-columns">
+<div>
+== What's on ==
+<div class="dcw-card">'''[[Exploring Urdu, December 2026]]'''<br />Contribute on Urdu Wikipedia and win prizes.</div>
+</div>
+<div>
+== News ==
+<div class="dcw-card">'''[[DCW organises second annual convening, honors its best contributors]]'''<br />27 December 2026</div>
+</div>
+<div>
+== Get involved ==
+<div class="dcw-card">'''[[Membership]]'''<br />Join the community.</div>
+<div class="dcw-card">'''[[Subscribe]]'''<br />Get our updates.</div>
+</div>
+</div>
