@@ -2,3 +2,6 @@
 !/.gitignore
 !/.vsls.json
 !/README
+# Our own skin is versioned here.
+!/DCW/
+!/DCW/**
