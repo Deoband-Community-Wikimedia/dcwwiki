@@ -1,5 +1,7 @@
 # Deoband Community Wikimedia, MediaWiki instance 
 
+[![Software Heritage](https://archive.softwareheritage.org/badge/origin/https://github.com/Deoband-Community-Wikimedia/dcwwiki/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Deoband-Community-Wikimedia/dcwwiki)
+
 This repository contains the configuration, skins, extensions, and customizations for the **Deoband Community Wikimedia (DCW)** MediaWiki installation. 
 
 ## Structure
