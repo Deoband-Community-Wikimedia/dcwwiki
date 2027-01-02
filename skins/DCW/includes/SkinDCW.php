@@ -39,10 +39,10 @@ class SkinDCW extends SkinMustache {
 
 		$data['url-mainpage'] = Title::newMainPage()->getLocalURL();
 		$data['url-logo'] = $logos['icon'] ?? $logos['1x'] ?? null;
-		$data['array-header-menu'] = $this->getMenu( $config['header_menu'] ?? [] );
+		$data['array-header-menu'] = $this->getMenu( $config['header_menu'] );
 		// Social links are drawn as icons below, so the menu keeps only the other links.
 		$footer = array_values( array_filter(
-			$this->getMenu( $config['footer_menu'] ?? [] ),
+			$this->getMenu( $config['footer_menu'] ),
 			static fn ( $item ) => !preg_match( '~^https?://(www\.)?(x|twitter|facebook|instagram|threads|youtube|linkedin)\.(com|net)/~i', $item['url'] )
 		) );
 		$data['array-footer-menu'] = array_values( array_filter( $footer, static fn ( $item ) => !$item['icon'] ) );
@@ -58,11 +58,8 @@ class SkinDCW extends SkinMustache {
 		$data['text-login'] = $this->msg( 'login' )->text();
 		$data['url-recentchanges'] = SpecialPage::getTitleFor( 'Recentchanges' )->getLocalURL();
 		$data['text-recentchanges'] = $this->msg( 'recentchanges' )->text();
-		$data['html-footer-blurb'] = $this->firstMessage( [ 'dcw-footer-blurb', 'wmau-footer-blurb' ], true );
-		// With no footer text set, show the wiki's licence line.
-		if ( $data['html-footer-blurb'] === '' && $title->exists() ) {
-			$data['html-footer-blurb'] = $this->msg( 'dcw-licence' )->rawParams( $this->getConfig()->get( 'RightsText' ) ?: 'CC BY-SA 4.0' )->parse();
-		}
+		$blurb = $this->msg( 'dcw-footer-blurb' );
+		$data['html-footer-blurb'] = $blurb->isDisabled() ? '' : $blurb->parse();
 		$data['is-home'] = $isHome;
 		// The home banner stays off until MediaWiki:Dcw-hero-text has some text.
 		$data['data-hero'] = $isHome && !$heroText->isDisabled() ? [
@@ -77,20 +74,20 @@ class SkinDCW extends SkinMustache {
 		return $data;
 	}
 
-	/** Menus come from MediaWiki:Dcw-config.json, else the page already used by the previous skin. */
+	/** Menus come from MediaWiki:Dcw-config.json; these are used for any menu it does not set. */
 	private function getMenuConfig(): array {
-		$config = json_decode( $this->firstMessage( [ 'dcw-config.json', 'wmau-config.json' ] ), true );
-		return is_array( $config ) ? $config : [];
-	}
-
-	private function firstMessage( array $keys, bool $parse = false ): string {
-		foreach ( $keys as $key ) {
-			$message = $this->msg( $key );
-			if ( !$message->isDisabled() ) {
-				return $parse ? $message->parse() : $message->plain();
-			}
-		}
-		return '';
+		$message = $this->msg( 'dcw-config.json' );
+		$config = $message->isDisabled() ? null : json_decode( $message->plain(), true );
+		return ( is_array( $config ) ? $config : [] ) + [
+			'header_menu' => [
+				[ 'page' => 'About' ], [ 'page' => 'Programs' ], [ 'page' => 'Partnerships' ], [ 'page' => 'News' ],
+				[ 'page' => 'Vision & Objectives', 'text' => 'Vision' ],
+			],
+			'footer_menu' => [
+				[ 'page' => 'Subscribe' ], [ 'page' => 'Membership', 'text' => 'Become a member' ],
+				[ 'page' => 'Friendly space policy' ], [ 'page' => 'Contact' ],
+			],
+		];
 	}
 
 	/** Items are {page|url, text, title, icon (a wiki file), icon_width, display: "both", class}. */

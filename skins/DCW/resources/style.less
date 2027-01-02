@@ -67,7 +67,7 @@ a { color: @blue; }
 .dcw-content .mw-heading h2 { border: 0; margin-bottom: 0; }
 .dcw-content .mw-parser-output > :first-child, .dcw-content .mw-heading:first-child h2 { margin-top: 0; }
 .dcw-content img { max-width: 100%; height: auto; }
-.dcw-content .wikitable { display: block; width: fit-content; max-width: 100%; overflow-x: auto; border: 0; background: transparent; }
+.dcw-content table { overflow-wrap: normal; word-break: normal; }
 .catlinks, .mw-hidden-catlinks { display: none; }
 .dcw-reader .mw-editsection { display: none; }
 
@@ -123,6 +123,7 @@ a { color: @blue; }
 	.dcw-brand b { font-size: 14px; }
 	.dcw-user { order: 8; width: 100%; justify-content: flex-end; }
 	.dcw-content { padding: 14px; }
+	.dcw-content .wikitable { display: block; max-width: 100%; overflow-x: auto; }
 	.dcw-hero > div, .dcw-hero > p { padding-inline: 16px; }
 	.row .col, .row .col-1, .row .col-2, .row .col-3 { flex-basis: 100%; }
 	.dcw-columns { grid-template-columns: minmax( 0, 1fr ); }
@@ -133,3 +134,46 @@ a { color: @blue; }
 	body { background: #fff; }
 	.dcw-content { border: 0; max-width: none; padding: 0; }
 }
+
+/* Colour and density. Logo colours: blue, red and green. */
+body { font-size: 15px; line-height: 1.55; background: #f3f7fc; }
+a { color: #1565b8; }
+.dcw-header { padding: 7px 0; border: 0; background: linear-gradient( 100deg, #0d2a52, #16468a ); }
+.dcw-header::after { content: ''; display: block; position: relative; top: 10px; height: 4px; margin-top: -4px; background: linear-gradient( 90deg, #c62f27 0 33%, #1f6fd0 33% 66%, #1f9a62 66% ); }
+.dcw-header .dcw-wrap { column-gap: 14px; }
+.dcw-brand img { width: 36px; height: 36px; }
+.dcw-brand b { font-size: 14px; }
+.dcw-nav a { padding: 5px 9px; font-size: 14.5px; }
+.dcw-nav a:hover { background: rgba( 255, 255, 255, 0.18 ); }
+.dcw-search { flex: 0 1 250px; min-width: 150px; }
+.dcw-search input { flex: 1; width: 0; min-width: 0; padding: 6px 14px; }
+@media ( min-width: 1241px ) {
+	.dcw-header .dcw-wrap { flex-wrap: nowrap; }
+	.dcw-brand, .dcw-nav, .dcw-user { flex: none; white-space: nowrap; }
+	.dcw-brand b { white-space: normal; }
+}
+.dcw-page { padding-top: 12px; padding-bottom: 22px; }
+.dcw-titlebar .firstHeading { margin-bottom: 8px; color: #0d2a52; font-size: 24px; }
+.dcw-content { padding: 14px 22px; border-color: #d3e0f0; border-top: 4px solid #1f6fd0; box-shadow: 0 2px 10px rgba( 13, 42, 82, 0.06 ); }
+.dcw-content.dcw-home { border: 0; box-shadow: none; }
+.dcw-content p { margin: 0.5em 0; }
+.dcw-content h2 { margin: 0.8em 0 0.5em; color: #0d2a52; font-size: 19px; }
+.dcw-content h3 { color: #16468a; font-size: 16px; }
+.dcw-content .mw-heading2 { border-bottom: 2px solid #dbe7f7; }
+.dcw-content .mw-heading2 h2::before { content: ''; display: inline-block; width: 5px; height: 0.95em; margin-inline-end: 9px; border-radius: 3px; vertical-align: -0.1em; background: linear-gradient( #1f6fd0, #1f9a62 ); }
+.dcw-content .wikitable > * > tr > th { background: #e3eefc; color: #0d2a52; }
+.dcw-hero > div { background: linear-gradient( 110deg, #0d2a52, #1a5aa8 60%, #1f8a5b ); padding: 18px 22px; }
+.dcw-card, .card { border-color: #d3e0f0; border-top: 4px solid #1f6fd0; box-shadow: 0 2px 10px rgba( 13, 42, 82, 0.07 ); }
+.row .col:nth-child( 3n + 2 ).card { border-top-color: #1f9a62; }
+.row .col:nth-child( 3n ).card { border-top-color: #c62f27; }
+.dcw-menu summary:hover { background: rgba( 127, 160, 200, 0.22 ); }
+.dcw-footer { padding: 14px 0; border: 0; border-top: 4px solid #1f9a62; background: #0d2a52; color: #c9d8ee; }
+.dcw-footer a { color: #fff; }
+.dcw-footer nav { margin-top: 10px; padding-top: 10px; border-color: rgba( 255, 255, 255, 0.18 ); }
+.dcw-footer nav .dcw-login { border-color: #fff; }
+.dcw-social a { width: 34px; height: 34px; border: 0; }
+.dcw-footer .dcw-social a { background: #fff; color: #0d2a52; }
+.dcw-social a:hover { transform: translateY( -2px ); }
+.dcw-footer .dcw-social li:nth-child( 3n + 1 ) a:hover { background: #1f6fd0; color: #fff; }
+.dcw-footer .dcw-social li:nth-child( 3n + 2 ) a:hover { background: #c62f27; color: #fff; }
+.dcw-footer .dcw-social li:nth-child( 3n ) a:hover { background: #1f9a62; color: #fff; }
