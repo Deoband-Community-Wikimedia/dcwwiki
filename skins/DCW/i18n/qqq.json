@@ -6,5 +6,5 @@
 	"dcw-page": "Label of the editing menu",
 	"dcw-menu": "Label of the phone menu button",
 	"dcw-hero-text": "Text of the home page banner. A hyphen turns the banner off.",
-	"dcw-licence": "Footer line. $1 is the licence name."
+	"dcw-footer-blurb": "Text in the footer."
 }

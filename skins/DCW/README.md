@@ -7,8 +7,8 @@ The DCW Wiki skin, matching DCW Engage. Forked from WMAU (GPL-3.0-or-later).
 
 On-wiki settings:
 
-- Menus: `MediaWiki:Dcw-config.json` (`header_menu`, `footer_menu`, `hero_menu`). Without it, `MediaWiki:Wmau-config.json` is used.
+- Menus: `MediaWiki:Dcw-config.json` (`header_menu`, `footer_menu`, `hero_menu`). Any menu it leaves out uses the built-in default.
 - Home banner: put a sentence in `MediaWiki:Dcw-hero-text` to turn it on.
-- Footer text: `MediaWiki:Dcw-footer-blurb`, else `MediaWiki:Wmau-footer-blurb`.
+- Footer text: `MediaWiki:Dcw-footer-blurb`.
 - Social icons are fixed in `includes/SkinDCW.php`, matching DCW Engage.
 - Extra CSS: `MediaWiki:Dcw.css`. Home page columns: see `docs/home.wikitext`.
