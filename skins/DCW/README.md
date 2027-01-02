@@ -11,4 +11,5 @@ On-wiki settings:
 - Home banner: put a sentence in `MediaWiki:Dcw-hero-text` to turn it on.
 - Footer text: `MediaWiki:Dcw-footer-blurb`.
 - Social icons are fixed in `includes/SkinDCW.php`, matching DCW Engage.
+- Installed app (PWA): name, colours and icons are in `resources/pwa/`.
 - Extra CSS: `MediaWiki:Dcw.css`. Home page columns: see `docs/home.wikitext`.

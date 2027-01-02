@@ -25,7 +25,7 @@
 	"AutoloadNamespaces": { "MediaWiki\\Skin\\DCW\\": "includes/" },
 	"MessagesDirs": { "DCW": [ "i18n" ] },
 	"HookHandlers": { "main": { "class": "MediaWiki\\Skin\\DCW\\Hooks" } },
-	"Hooks": { "SkinTemplateNavigation::Universal": "main" },
+	"Hooks": { "BeforePageDisplay": "main", "SkinTemplateNavigation::Universal": "main" },
 	"ResourceModules": {
 		"skins.dcw": {
 			"class": "MediaWiki\\ResourceLoader\\SkinModule",
