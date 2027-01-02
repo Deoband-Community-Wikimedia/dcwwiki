@@ -1,7 +1,7 @@
 {
 	"@metadata": { "authors": [ "Deoband Community Wikimedia" ] },
 	"skinname-dcw": "DCW",
-	"dcw-desc": "The DCW Wiki skin, matching DCW Engage.",
+	"dcw-desc": "MediaWiki skin for Deoband Community Wikimedia, styled to match [https://engage.dcwwiki.org DCW Engage] (based on WMAU by Caddie Brain and Sam Wilson).",
 	"dcw-brand": "Deoband Community Wikimedia",
 	"dcw-page": "Page",
 	"dcw-menu": "Menu",

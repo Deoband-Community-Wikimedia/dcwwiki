@@ -1,7 +1,7 @@
 {
 	"name": "DCW",
 	"version": "1.0.0",
-	"author": [ "Deoband Community Wikimedia", "Based on WMAU by Caddie Brain and Sam Wilson" ],
+	"author": [ "Deoband Community Wikimedia" ],
 	"url": "https://dcwwiki.org",
 	"descriptionmsg": "dcw-desc",
 	"namemsg": "skinname-dcw",
