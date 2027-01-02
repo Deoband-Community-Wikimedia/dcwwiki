@@ -103,26 +103,14 @@ $wgUsePathInfo = true;
 ## The URL paths to the logo.  Make sure you change this from the default,
 ## or else you'll overwrite your logo when you upgrade!
 
+$dcwLogo = 'https://engage.dcwwiki.org/assets/chapters/generic.svg';
 $wgLogos = [
-	'1x' => "{$wgUploadPath}/dcwwiki/images/5/56/DCW_logo.png",		// path to 1x version
-	'1.5x' => "{$wgUploadPath}/dcwwiki/images/5/56/DCW_logo.png",	// path to 1.5x version
-	'2x' => "{$wgUploadPath}/dcwwiki/images/5/56/DCW_logo.png",		// path to 2x version
-	'svg' => "{$wgUploadPath}/dcwwiki/images/5/56/DCW_logo.png",		// path to svg version
-	'icon' => "{$wgUploadPath}/dcwwiki/images/5/56/DCW_logo.png",			// A version of the logo without wordmark and tagline
-	'wordmark' => [
-		'src' => "{$wgUploadPath}/dcwwiki/images/5/56/DCW_logo.png",	// path to wordmark version
-		'1x' => "{$wgUploadPath}/dcwwiki/images/5/56/DCW_logo.png",		// optional if you want to support browsers with SVG support with an SVG logo.
-		'width' => 135,
-		'height' => 135,
-	],
-	'tagline' => [
-		'src' => "{$wgUploadPath}/dcwwiki/images/5/56/DCW_logo.png",		// path to tagline version
-		'width' => 135,
-		'height' => 135,
-	],
+	'1x' => $dcwLogo,
+	'svg' => $dcwLogo,
+	'icon' => $dcwLogo,
 ];
 
-$wgFavicon = "{$wgUploadPath}/dcwwiki/images/4/40/DCW_logo.svg";
+$wgFavicon = $dcwLogo;
 ## UPO means: this is also a user preference option
 
 $wgEnotifUserTalk = false; # UPO
